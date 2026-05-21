@@ -30,7 +30,7 @@ jobs:
       - name: Build
         env:
           # Replace with your GitHub repo name, e.g. /pelly-portfolio/
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_BASE_PATH: /
         run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
