@@ -1,0 +1,142 @@
+.app {
+  padding-bottom: 4rem;
+}
+
+main section {
+  padding: 3.5rem 0;
+}
+
+main section + section {
+  border-top: 1px solid var(--border);
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  margin-bottom: 0.5rem;
+}
+
+.card {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--shadow);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  border-color: rgba(183, 148, 246, 0.4);
+}
+
+.card + .card {
+  margin-top: 1rem;
+}
+
+.card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text);
+}
+
+.card-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0.25rem 0 0;
+}
+
+.card-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.card-location {
+  font-size: 0.85rem;
+  color: var(--accent-deep);
+}
+
+.highlight-list {
+  margin: 0.75rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.highlight-list li {
+  margin-bottom: 0.4rem;
+}
+
+.highlight-list li::marker {
+  color: var(--accent);
+}
+
+.about-text {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.connect {
+  text-align: center;
+  padding: 4rem 0 5rem;
+}
+
+.connect-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 400;
+  margin: 0 0 1.25rem;
+  color: var(--text);
+}
+
+.connect-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  max-width: 40rem;
+  margin: 0 auto 2rem;
+}
+
+.connect-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.85rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--lavender), #d6bcfa);
+  border: 1px solid rgba(159, 122, 234, 0.25);
+  border-radius: 999px;
+  box-shadow: 0 6px 24px rgba(159, 122, 234, 0.22);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.connect-btn:hover {
+  color: var(--text);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(159, 122, 234, 0.32);
+}
+
+.connect-btn-icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+}
